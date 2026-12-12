@@ -10,10 +10,10 @@ No saved data found (episodes.txt). Starting with an empty playlist.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ No saved data found (episodes.txt). Starting with an empty playlist.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 1
 Insert episode at:
@@ -94,10 +94,10 @@ ID	Title			Time
 ============================================
 
 Enter your choice: 9
-BST nodes: 5 | Playlist episodes: 5 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 5 | Playlist episodes: 5 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 1
   [20] Linked List Basics
   [30] Stacks in Practice
@@ -106,10 +106,10 @@ Enter your choice: 1
   [70] Queue Simulation
 
 Enter your choice: 9
-BST nodes: 5 | Playlist episodes: 5 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 5 | Playlist episodes: 5 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 2
   [50] Introduction to Arrays
   [30] Stacks in Practice

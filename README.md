@@ -66,7 +66,7 @@ That is ID, then minutes, then title. Because of this a title can not contain th
 | 6 | Display playlist |
 | 7 | Playlist summary (count, total time, longest, shortest) |
 | 8 | Sort by duration |
-| 9 | Show the BST (inorder, preorder, postorder) |
+| 9 | Show ID views (the BST inorder, preorder and postorder walks) |
 | 10 | Add one episode to Up Next |
 | 11 | Put the whole playlist in Up Next |
 | 12 | Play next |

@@ -10,10 +10,10 @@ Loaded 1 episode(s) from episodes.txt.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ Loaded 1 episode(s) from episodes.txt.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 6
 Playlist contains 1 episodes:

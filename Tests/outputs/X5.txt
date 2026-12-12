@@ -10,10 +10,10 @@ No saved data found (episodes.txt). Starting with an empty playlist.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ No saved data found (episodes.txt). Starting with an empty playlist.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 1
 Insert episode at:
@@ -95,7 +95,7 @@ History - 3/500:
 
 Enter your choice: 3
 Enter episode ID to remove: 2
-Removed "Two" from the playlist and the index (also 0 from Up Next, 1 from History).
+Removed "Two" from the playlist (also 0 from Up Next, 1 from History).
 
 Enter your choice: 15
 Now playing: [4] Four (40 min)

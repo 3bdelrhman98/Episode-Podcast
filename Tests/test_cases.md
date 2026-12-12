@@ -13,7 +13,7 @@ Every row was run and the real output matched the expected output. The input of 
 | Normal | Update the duration of ID 5 to 40 | New value in the table | 40 min | Pass | T01 |
 | Normal | Insert at the beginning, position 2, position 10 and position 1 | The list follows the positions | 40, 30, 70, 50, 20 | Pass | T12 |
 | Empty | Display, search, remove, play next and Back with no data | Safe messages | Playlist is empty. Episode 1 not found. Up Next is empty. No previous episode. | Pass | T02 |
-| Single item | Summary, sort and BST with one episode | Works, height 1 | BST nodes 1, height 1 | Pass | T04 |
+| Single item | Summary, sort and BST with one episode | Works, height 1 | Saved IDs 1, levels 1 | Pass | T04 |
 | Boundary | Remove the last episode, then the first | The list is correct at both ends | 6 rows, then 5 rows starting at 30 | Pass | T11 |
 | Boundary | 502 plays with a history of 500 | Full message, oldest entry dropped | History is full (500 episodes). History 500/500 | Pass | T08 |
 | Boundary | Remove a leaf, a node with one child, and the root | BST stays correct | Preorder 60, 40, 70, 80 at the end | Pass | T09 |

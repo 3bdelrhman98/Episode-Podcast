@@ -10,10 +10,10 @@ No saved data found (episodes.txt). Starting with an empty playlist.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ No saved data found (episodes.txt). Starting with an empty playlist.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 1
 Insert episode at:
@@ -52,26 +52,26 @@ ID	Title			Time
 ============================================
 
 Enter your choice: 9
-BST nodes: 1 | Playlist episodes: 1 | Tree height: 1
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 1 | Playlist episodes: 1 | Levels: 1
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 1
   [1] Only One
 
 Enter your choice: 9
-BST nodes: 1 | Playlist episodes: 1 | Tree height: 1
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 1 | Playlist episodes: 1 | Levels: 1
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 2
   [1] Only One
 
 Enter your choice: 9
-BST nodes: 1 | Playlist episodes: 1 | Tree height: 1
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 1 | Playlist episodes: 1 | Levels: 1
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 3
   [1] Only One
 
@@ -101,7 +101,7 @@ No previous episode.
 
 Enter your choice: 3
 Enter episode ID to remove: 1
-Removed "Only One" from the playlist and the index (also 0 from Up Next, 0 from History).
+Removed "Only One" from the playlist (also 0 from Up Next, 0 from History).
 
 Enter your choice: 15
 Now playing: nothing.
@@ -114,7 +114,7 @@ Enter your choice: 6
 Playlist is empty.
 
 Enter your choice: 9
-Index is empty.
+Playlist is empty.
 
 Enter your choice: 0
 Saved 0 episode(s) to episodes.txt.

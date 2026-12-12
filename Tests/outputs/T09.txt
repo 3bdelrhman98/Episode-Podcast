@@ -10,10 +10,10 @@ No saved data found (episodes.txt). Starting with an empty playlist.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ No saved data found (episodes.txt). Starting with an empty playlist.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 1
 Insert episode at:
@@ -101,10 +101,10 @@ Enter duration (minutes): 33
 Episode [80] added. Playlist now has 7 episode(s).
 
 Enter your choice: 9
-BST nodes: 7 | Playlist episodes: 7 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 7 | Playlist episodes: 7 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 1
   [20] Linked List Basics
   [30] Stacks in Practice
@@ -116,13 +116,13 @@ Enter your choice: 1
 
 Enter your choice: 3
 Enter episode ID to remove: 20
-Removed "Linked List Basics" from the playlist and the index (also 0 from Up Next, 0 from History).
+Removed "Linked List Basics" from the playlist (also 0 from Up Next, 0 from History).
 
 Enter your choice: 9
-BST nodes: 6 | Playlist episodes: 6 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 6 | Playlist episodes: 6 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 2
   [50] Introduction to Arrays
   [30] Stacks in Practice
@@ -133,13 +133,13 @@ Enter your choice: 2
 
 Enter your choice: 3
 Enter episode ID to remove: 30
-Removed "Stacks in Practice" from the playlist and the index (also 0 from Up Next, 0 from History).
+Removed "Stacks in Practice" from the playlist (also 0 from Up Next, 0 from History).
 
 Enter your choice: 9
-BST nodes: 5 | Playlist episodes: 5 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 5 | Playlist episodes: 5 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 2
   [50] Introduction to Arrays
   [40] Binary Search Explained
@@ -149,13 +149,13 @@ Enter your choice: 2
 
 Enter your choice: 3
 Enter episode ID to remove: 50
-Removed "Introduction to Arrays" from the playlist and the index (also 0 from Up Next, 0 from History).
+Removed "Introduction to Arrays" from the playlist (also 0 from Up Next, 0 from History).
 
 Enter your choice: 9
-BST nodes: 4 | Playlist episodes: 4 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 4 | Playlist episodes: 4 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 2
   [60] Binary Trees 101
   [40] Binary Search Explained
@@ -163,10 +163,10 @@ Enter your choice: 2
   [80] Sorting Algorithms
 
 Enter your choice: 9
-BST nodes: 4 | Playlist episodes: 4 | Tree height: 3
-1. Inorder (sorted by ID)
-2. Preorder
-3. Postorder
+Saved IDs: 4 | Playlist episodes: 4 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
 Enter your choice: 1
   [40] Binary Search Explained
   [60] Binary Trees 101

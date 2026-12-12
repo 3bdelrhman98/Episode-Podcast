@@ -10,10 +10,10 @@ No saved data found (episodes.txt). Starting with an empty playlist.
  6. Display playlist
  7. Playlist summary
  8. Sort playlist by duration
- 9. Show BST index 
--- Playback (Queue + Stack) --
+ 9. Show ID views
+-- Playback --
 10. Add episode to Up Next
-11. Queue the whole playlist
+11. Add the whole playlist to Up Next
 12. Play next
 13. Play episode by ID
 14. Back to previous episode
@@ -21,7 +21,7 @@ No saved data found (episodes.txt). Starting with an empty playlist.
 -- File --
 16. Save now
 -- Sort --
-17. Show episodes sorted by ID (BST)
+17. Show episodes sorted by ID
  0. Save and Exit
 Enter your choice: 6
 Playlist is empty.
@@ -42,14 +42,14 @@ Enter part of the title: x
 No episodes match "x".
 
 Enter your choice: 9
-Index is empty.
+Playlist is empty.
 
 Enter your choice: 10
 Enter episode ID to add to Up Next: 1
 Error: Episode 1 not found.
 
 Enter your choice: 11
-Playlist is empty. Nothing to queue.
+Playlist is empty. Nothing to add.
 
 Enter your choice: 12
 Up Next is empty.
@@ -69,7 +69,7 @@ Playlist sorted by duration (shortest first).
 Playlist is empty.
 
 Enter your choice: 17
-Index is empty.
+Playlist is empty.
 
 Enter your choice: 0
 Saved 0 episode(s) to episodes.txt.

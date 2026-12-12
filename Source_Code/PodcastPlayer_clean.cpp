@@ -192,7 +192,7 @@ void add_to_upnext() {
 }
 void q_whole_playlist() {
     if (getHead() == NULL) {
-        cout << "Playlist is empty. Nothing to queue.\n";
+        cout << "Playlist is empty. Nothing to add.\n";
         return;
     }
     int added = 0;
@@ -525,7 +525,7 @@ void delete_episode() {
     int fromStack = s_removeId(id);
     if (curr_Id == id)
         curr_Id = -1;
-    cout << "Removed \"" << title << "\" from the playlist and the index";
+    cout << "Removed \"" << title << "\" from the playlist";
     cout << " (also " << fromQueue << " from Up Next, " << fromStack << " from History).\n";
 }
 void search_episodeTitle() {
@@ -638,12 +638,12 @@ void search_episodeTitle() {
     }
     void display_episodes() {
         if (root == NULL) {
-            cout << "Index is empty.\n";
+            cout << "Playlist is empty.\n";
             return;
         }
-        cout << "BST nodes: " << root->count_nodes() << " | Playlist episodes: " << listSize()
-            << " | Tree height: " << root->hight_bst() << "\n";
-        cout << "1. Inorder (sorted by ID)\n2. Preorder\n3. Postorder\n";
+        cout << "Saved IDs: " << root->count_nodes() << " | Playlist episodes: " << listSize()
+            << " | Levels: " << root->hight_bst() << "\n";
+        cout << "1. Sorted by ID\n2. Parent first\n3. Children first\n";
         int choice = readint("Enter your choice: ");
         switch (choice) {
         case 1:
@@ -661,10 +661,10 @@ void search_episodeTitle() {
     }
 void sort_by_id() {
     if (root == NULL) {
-        cout << "Index is empty.\n";
+        cout << "Playlist is empty.\n";
         return;
     }
-    cout << "Episodes sorted by ID using BST:\n";
+    cout << "Episodes sorted by ID:\n";
     root->inOrder();
 }
 int load_episodes(string fileName, node*& root) {
@@ -750,10 +750,10 @@ int main() {
         cout << " 6. Display playlist\n";
         cout << " 7. Playlist summary\n";
         cout << " 8. Sort playlist by duration\n";
-        cout << " 9. Show BST index \n";
-        cout << "-- Playback (Queue + Stack) --\n";
+        cout << " 9. Show ID views\n";
+        cout << "-- Playback --\n";
         cout << "10. Add episode to Up Next\n";
-        cout << "11. Queue the whole playlist\n";
+        cout << "11. Add the whole playlist to Up Next\n";
         cout << "12. Play next\n";
         cout << "13. Play episode by ID\n";
         cout << "14. Back to previous episode\n";
@@ -761,7 +761,7 @@ int main() {
         cout << "-- File --\n";
         cout << "16. Save now\n";
         cout << "-- Sort --\n";
-        cout << "17. Show episodes sorted by ID (BST)\n";
+        cout << "17. Show episodes sorted by ID\n";
         cout << " 0. Save and Exit\n";
         choice = readint("Enter your choice: ");
         switch (choice) {
