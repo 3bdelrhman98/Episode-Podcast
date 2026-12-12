@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -47,10 +47,10 @@ Episode 30 is already playing.
 
 Enter your choice: 15
 Now playing: [30] Stacks in Practice (28 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 0/500:
-  (empty)
+Up Next - 0 episode(s):
+  Empty
+History - 0/500:
+  Empty
 
 Enter your choice: 0
 Saved 1 episode(s) to episodes.txt.

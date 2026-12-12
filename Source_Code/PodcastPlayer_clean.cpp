@@ -41,7 +41,7 @@ int s_peek() {
 }
 void s_display() {
     if (s_isEmpty()) {
-        cout << "  (empty)\n";
+        cout << "  Empty\n";
         return;
     }
     for (int i = top; i >= 0; i--)
@@ -143,7 +143,7 @@ int q_size() {
 }
 void q_display() {
     if (front == NULL) {
-        cout << "  (empty)\n";
+        cout << "  Empty\n";
         return;
     }
     int position = 1;
@@ -213,11 +213,11 @@ void play_next_ep() {
 }
 void status() {
     show_now_playing();
-    cout << "Up Next (Queue) - " << q_size() << " episode(s):\n";
+    cout << "Up Next - " << q_size() << " episode(s):\n";
     q_display();
     if (!q_isEmpty())
         cout << "  Next to play: " << q_peek() << " | Last in line: " << q_getrear() << "\n";
-    cout << "History (Stack, top first) - " << s_size() << "/" << MAX_HISTORY << ":\n";
+    cout << "History - " << s_size() << "/" << MAX_HISTORY << ":\n";
     s_display();
     if (!s_isEmpty())
         cout << "  Back will return to: " << s_peek() << "\n";
@@ -742,7 +742,7 @@ int main() {
     load_data();
     do {
         cout << "\n----------- Main Menu -----------\n";
-        cout << " 1. Add episode (choose location)\n";
+        cout << " 1. Add episode\n";
         cout << " 2. Update episode\n";
         cout << " 3. Remove episode\n";
         cout << " 4. Search episode by ID\n";

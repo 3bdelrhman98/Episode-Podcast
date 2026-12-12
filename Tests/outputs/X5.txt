@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -85,9 +85,9 @@ Now playing: [4] Four (40 min)
 
 Enter your choice: 15
 Now playing: [4] Four (40 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 3/500:
+Up Next - 0 episode(s):
+  Empty
+History - 3/500:
   1. Episode ID 3
   2. Episode ID 2
   3. Episode ID 1
@@ -99,9 +99,9 @@ Removed "Two" from the playlist and the index (also 0 from Up Next, 1 from Histo
 
 Enter your choice: 15
 Now playing: [4] Four (40 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 2/500:
+Up Next - 0 episode(s):
+  Empty
+History - 2/500:
   1. Episode ID 3
   2. Episode ID 1
   Back will return to: 3
@@ -111,9 +111,9 @@ Now playing: [3] Three (30 min)
 
 Enter your choice: 15
 Now playing: [3] Three (30 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 1/500:
+Up Next - 0 episode(s):
+  Empty
+History - 1/500:
   1. Episode ID 1
   Back will return to: 1
 

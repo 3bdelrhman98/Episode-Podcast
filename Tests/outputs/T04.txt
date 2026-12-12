@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -88,10 +88,10 @@ Episode 1 is already playing.
 
 Enter your choice: 15
 Now playing: [1] Only One (10 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 0/500:
-  (empty)
+Up Next - 0 episode(s):
+  Empty
+History - 0/500:
+  Empty
 
 Enter your choice: 12
 Up Next is empty.
@@ -105,10 +105,10 @@ Removed "Only One" from the playlist and the index (also 0 from Up Next, 0 from 
 
 Enter your choice: 15
 Now playing: nothing.
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 0/500:
-  (empty)
+Up Next - 0 episode(s):
+  Empty
+History - 0/500:
+  Empty
 
 Enter your choice: 6
 Playlist is empty.

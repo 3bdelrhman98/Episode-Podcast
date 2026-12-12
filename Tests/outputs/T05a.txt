@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -156,13 +156,13 @@ Added to Up Next at position 3.
 
 Enter your choice: 15
 Now playing: nothing.
-Up Next (Queue) - 3 episode(s):
+Up Next - 3 episode(s):
   1. Episode ID 30
   2. Episode ID 70
   3. Episode ID 20
   Next to play: 30 | Last in line: 20
-History (Stack, top first) - 0/500:
-  (empty)
+History - 0/500:
+  Empty
 
 Enter your choice: 12
 Now playing: [30] Stacks in Practice (28 min)
@@ -176,10 +176,10 @@ Now playing: [50] Introduction to Arrays (35 min)
 
 Enter your choice: 15
 Now playing: [50] Introduction to Arrays (35 min)
-Up Next (Queue) - 1 episode(s):
+Up Next - 1 episode(s):
   1. Episode ID 20
   Next to play: 20 | Last in line: 20
-History (Stack, top first) - 2/500:
+History - 2/500:
   1. Episode ID 70
   2. Episode ID 30
   Back will return to: 70

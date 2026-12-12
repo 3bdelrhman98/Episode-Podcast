@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -126,11 +126,11 @@ Added to Up Next at position 2.
 
 Enter your choice: 15
 Now playing: [40] Binary Search Explained (38 min)
-Up Next (Queue) - 2 episode(s):
+Up Next - 2 episode(s):
   1. Episode ID 40
   2. Episode ID 40
   Next to play: 40 | Last in line: 40
-History (Stack, top first) - 3/500:
+History - 3/500:
   1. Episode ID 50
   2. Episode ID 60
   3. Episode ID 40
@@ -142,9 +142,9 @@ Removed "Binary Search Explained" from the playlist and the index (also 2 from U
 
 Enter your choice: 15
 Now playing: nothing.
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 2/500:
+Up Next - 0 episode(s):
+  Empty
+History - 2/500:
   1. Episode ID 50
   2. Episode ID 60
   Back will return to: 50
@@ -159,9 +159,9 @@ Removed "Binary Trees 101" from the playlist and the index (also 0 from Up Next,
 
 Enter your choice: 15
 Now playing: nothing.
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 1/500:
+Up Next - 0 episode(s):
+  Empty
+History - 1/500:
   1. Episode ID 50
   Back will return to: 50
 

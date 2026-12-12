@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -126,14 +126,14 @@ Now playing: [30] Stacks in Practice (28 min)
 
 Enter your choice: 15
 Now playing: [30] Stacks in Practice (28 min)
-Up Next (Queue) - 5 episode(s):
+Up Next - 5 episode(s):
   1. Episode ID 80
   2. Episode ID 50
   3. Episode ID 40
   4. Episode ID 70
   5. Episode ID 60
   Next to play: 80 | Last in line: 60
-History (Stack, top first) - 1/500:
+History - 1/500:
   1. Episode ID 20
   Back will return to: 20
 
@@ -142,7 +142,7 @@ Enter your choice: 11
 
 Enter your choice: 15
 Now playing: [30] Stacks in Practice (28 min)
-Up Next (Queue) - 12 episode(s):
+Up Next - 12 episode(s):
   1. Episode ID 80
   2. Episode ID 50
   3. Episode ID 40
@@ -156,7 +156,7 @@ Up Next (Queue) - 12 episode(s):
   11. Episode ID 70
   12. Episode ID 60
   Next to play: 80 | Last in line: 60
-History (Stack, top first) - 1/500:
+History - 1/500:
   1. Episode ID 20
   Back will return to: 20
 

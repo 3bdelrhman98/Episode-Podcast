@@ -2,7 +2,7 @@
 Loaded 3 episode(s) from episodes.txt.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID

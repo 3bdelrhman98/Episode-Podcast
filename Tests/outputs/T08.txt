@@ -2,7 +2,7 @@
 No saved data found (episodes.txt). Starting with an empty playlist.
 
 ----------- Main Menu -----------
- 1. Add episode (choose location)
+ 1. Add episode
  2. Update episode
  3. Remove episode
  4. Search episode by ID
@@ -2056,9 +2056,9 @@ Now playing: [2] Second (20 min)
 
 Enter your choice: 15
 Now playing: [2] Second (20 min)
-Up Next (Queue) - 0 episode(s):
-  (empty)
-History (Stack, top first) - 500/500:
+Up Next - 0 episode(s):
+  Empty
+History - 500/500:
   1. Episode ID 1
   2. Episode ID 2
   3. Episode ID 1
