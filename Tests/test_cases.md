@@ -35,63 +35,48 @@ To repeat all 26 runs, build with `Source_Code\run.bat`, then from the project f
 powershell -ExecutionPolicy Bypass -File Tests\run_all.ps1
 ```
 
-## 2. Console screenshots
+## 2. Screenshots
 
-Save them in `Screenshots/` with these names. Type each value and press Enter. The comma only separates the values. The steps continue in the same run until the session ends.
+All images are in `Screenshots/`, and the report shows them as Figures 1 to 28 with captions.
 
-### Session A: start with no data file
+### Screenshots of a live run (01 to 39, .jpeg), normal operation
 
-Delete `Source_Code/episodes.txt`, then double-click `Source_Code/run.bat`.
+| Files | What they show |
+| --- | --- |
+| 01 to 02 | Main menu and the add menu |
+| 03 to 08 | Adding at the beginning, at the end and at a chosen position, then the playlist |
+| 09 to 13 | Updating the duration and the title, then the playlist |
+| 14 to 15 | Removing an episode |
+| 16 to 20 | Search by ID and by title, and choosing the summary |
+| 21 | Sort by duration |
+| 22 to 25 | The three BST views (inorder, preorder, postorder) |
+| 26 to 32 | Adding to Up Next, one episode and the whole playlist |
+| 33 to 36 | Play next, play by ID and Back |
+| 37 | Player status |
+| 38 to 39 | Save now, and episodes in ID order |
 
-| File name | Type | It shows | Category |
-| --- | --- | --- | --- |
-| 01_main_menu.png | nothing | The menu and the first-start message | Normal |
-| 02_empty_state.png | 6, 9, 12, 14, 3, 1 | Safe messages on empty structures | Empty structure |
-| 03_invalid_menu.png | abc, 99 | The program recovers from bad choices | Invalid data |
-| 04_add_episode.png | 1, 3, 5, Intro to Stacks, 30 | Adding a record | Normal |
-| 05_single_item.png | 7, 9, 1 | Summary and BST with one node | Boundary and single item |
-| 06_duplicate_invalid_id.png | 1, 3, 5, then 1, 3, -5, then 13, 99 | Duplicate, negative and missing ID | Invalid data |
-| 07_insert_positions.png | 1, 1, 3, Queues Explained, 45, then 1, 2, 8, Binary Trees 101, 25, 2, then 6 | List order 3, 8, 5 | Normal (linked list) |
-| 08_update.png | 2, 5, 2, 40, then 4, 5 | Episode 5 now has 40 min | Normal |
+### Captured program output (.png)
 
-Type 0 to leave.
+These are not screen captures. They are the output of the scripted test runs in `outputs/`, drawn as images.
 
-### Session B: start with the sample data
-
-In `Source_Code/`, copy `sample_episodes.txt` over `episodes.txt`, then run the program.
-
-| File name | Type | It shows | Category |
-| --- | --- | --- | --- |
-| 09_load_and_display.png | 6 | 7 episodes loaded, playlist before the sort | Normal, file |
-| 10_search.png | 4, 40, then 5, binary | BST search by ID and linear search by title | Algorithm |
-| 11_bst_traversals.png | 9, 1, then 9, 2, then 9, 3 | Inorder, preorder, postorder, 7 nodes, height 3 | Algorithm (BST) |
-| 12_sort_by_duration.png | 8 | Order 20, 30, 80, 50, 40, 70, 60 | Algorithm |
-| 13_show_by_id.png | 17 | IDs 20 to 80 in order | Algorithm |
-| 14_queue_fifo.png | 10, 30, then 10, 70, then 10, 40, then 15, 12, 12 | 30 plays first, then 70 | Integration (queue) |
-| 15_status_before_remove.png | 13, 40, then 13, 50, then 13, 40, then 15 | 40 is playing, in Up Next and in History | Integration |
-| 16_remove_everywhere.png | 3, 40, then 15, then 4, 40 | 40 is gone from all structures | Integration |
-| 17_stack_back_lifo.png | 14, 14, 14, 14 | 50, 70, 30, then No previous episode. | Integration (stack) |
-| 18_delete_bst_root.png | 3, 50, then 9, 2 | 60 becomes the root | Boundary (BST) |
-| 19_save_and_exit.png | 0 | Saved 5 episode(s), Goodbye! | File |
-
-### Single screenshots
-
-| File name | How | It shows |
+| File | Tests | Category |
 | --- | --- | --- |
-| 20_damaged_file.png | Copy `Tests/inputs/damaged_episodes.txt` over `Source_Code/episodes.txt` and start the program | Warnings for lines 4 to 8, 3 episodes loaded |
-| 21_history_full.png | Open `Tests/outputs/T08.txt` and capture the full message and the last status, or run `inputs/T08.txt` (502 plays is too many to type) | Full capacity of the fixed array |
-| 22_all_tests.png | Run `Tests\run_all.ps1` | 26 of 26 scenarios |
+| output_01_empty_structures.png | E1 to E3 | Empty structure |
+| output_02_invalid_input.png | I1 to I6 | Invalid data |
+| output_03_remove_everywhere.png | G3 | Integration |
+| output_04_history_full.png | B4 | Full capacity of the fixed array |
+| output_05_damaged_file.png | F2 | File handling |
+| output_06_all_tests.png | all 26 scenarios | Test run |
+| output_07_single_item.png | B1 | Single item |
 
-## 3. Code screenshots
+## 3. Code images
 
-Section 6 of the report needs a few readable code screenshots. Each one needs a caption and a short explanation.
-
-| File name | File and lines | What to explain |
-| --- | --- | --- |
-| code_01_structs.png | PodcastPlayer.h, `struct Episode` and `struct node` | The BST node points to the record and does not copy it |
-| code_02_stack.png | PodcastPlayer_clean.cpp, 20 to 36 | Push on a full array, and pop |
-| code_03_queue.png | PodcastPlayer_clean.cpp, 103 to 127 | enqueue and dequeue with front and rear |
-| code_04_linked_list.png | PodcastPlayer_clean.cpp, 264 to 282 | Insert at a position |
-| code_05_bst_delete.png | PodcastPlayer_clean.cpp, 569 to 597 | The delete cases and the successor |
-| code_06_sort.png | PodcastPlayer_clean.cpp, 391 to 416 | The sort, and why the BST pointers are fixed |
-| code_07_integration.png | PodcastPlayer_clean.cpp, 514 to 530 | One remove updates every structure |
+| File | What it shows |
+| --- | --- |
+| code_01_structs.png | `struct Episode` and `struct node` |
+| code_02_stack.png | Push on a full history stack |
+| code_03_queue.png | enqueue and dequeue with front and rear |
+| code_04_linked_list.png | Insert at a position |
+| code_05_bst_delete.png | The BST delete cases and the successor |
+| code_06_sort.png | The duration sort, and fixing the BST pointers |
+| code_07_integration.png | One remove updates every structure |
