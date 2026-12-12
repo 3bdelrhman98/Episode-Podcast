@@ -99,7 +99,7 @@ The script uses a temporary folder, so it does not touch your episodes.txt. Test
 
 ## Team
 
-Misr University for Science and Technology (MUST), College of Information Technology. Practical section 7233, team 57.
+Misr University for Science and Technology (MUST), College of Information Technology. Practical section 7233,7237 team 57.
 
 | Name | University ID |
 | --- | --- |
