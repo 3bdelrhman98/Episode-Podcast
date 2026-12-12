@@ -1,0 +1,7 @@
+50|35|Introduction to Arrays
+30|28|Stacks in Practice
+70|42|Queue Simulation
+20|25|Linked List Basics
+40|38|Binary Search Explained
+60|45|Binary Trees 101
+80|33|Sorting Algorithms

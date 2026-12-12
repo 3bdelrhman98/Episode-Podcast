@@ -1,0 +1,201 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode (choose location)
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show BST index 
+-- Playback (Queue + Stack) --
+10. Add episode to Up Next
+11. Queue the whole playlist
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID (BST)
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 50
+Enter title: Introduction to Arrays
+Enter duration (minutes): 35
+Episode [50] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 30
+Enter title: Stacks in Practice
+Enter duration (minutes): 28
+Episode [30] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 70
+Enter title: Queue Simulation
+Enter duration (minutes): 42
+Episode [70] added. Playlist now has 3 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 20
+Enter title: Linked List Basics
+Enter duration (minutes): 25
+Episode [20] added. Playlist now has 4 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 40
+Enter title: Binary Search Explained
+Enter duration (minutes): 38
+Episode [40] added. Playlist now has 5 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 60
+Enter title: Binary Trees 101
+Enter duration (minutes): 45
+Episode [60] added. Playlist now has 6 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 80
+Enter title: Sorting Algorithms
+Enter duration (minutes): 33
+Episode [80] added. Playlist now has 7 episode(s).
+
+Enter your choice: 9
+BST nodes: 7 | Playlist episodes: 7 | Tree height: 3
+1. Inorder (sorted by ID)
+2. Preorder
+3. Postorder
+Enter your choice: 1
+  [20] Linked List Basics
+  [30] Stacks in Practice
+  [40] Binary Search Explained
+  [50] Introduction to Arrays
+  [60] Binary Trees 101
+  [70] Queue Simulation
+  [80] Sorting Algorithms
+
+Enter your choice: 9
+BST nodes: 7 | Playlist episodes: 7 | Tree height: 3
+1. Inorder (sorted by ID)
+2. Preorder
+3. Postorder
+Enter your choice: 2
+  [50] Introduction to Arrays
+  [30] Stacks in Practice
+  [20] Linked List Basics
+  [40] Binary Search Explained
+  [70] Queue Simulation
+  [60] Binary Trees 101
+  [80] Sorting Algorithms
+
+Enter your choice: 9
+BST nodes: 7 | Playlist episodes: 7 | Tree height: 3
+1. Inorder (sorted by ID)
+2. Preorder
+3. Postorder
+Enter your choice: 3
+  [20] Linked List Basics
+  [40] Binary Search Explained
+  [30] Stacks in Practice
+  [60] Binary Trees 101
+  [80] Sorting Algorithms
+  [70] Queue Simulation
+  [50] Introduction to Arrays
+
+Enter your choice: 10
+Enter episode ID to add to Up Next: 30
+Added to Up Next at position 1.
+
+Enter your choice: 10
+Enter episode ID to add to Up Next: 70
+Added to Up Next at position 2.
+
+Enter your choice: 10
+Enter episode ID to add to Up Next: 20
+Added to Up Next at position 3.
+
+Enter your choice: 15
+Now playing: nothing.
+Up Next (Queue) - 3 episode(s):
+  1. Episode ID 30
+  2. Episode ID 70
+  3. Episode ID 20
+  Next to play: 30 | Last in line: 20
+History (Stack, top first) - 0/500:
+  (empty)
+
+Enter your choice: 12
+Now playing: [30] Stacks in Practice (28 min)
+
+Enter your choice: 12
+Now playing: [70] Queue Simulation (42 min)
+
+Enter your choice: 13
+Enter episode ID to play: 50
+Now playing: [50] Introduction to Arrays (35 min)
+
+Enter your choice: 15
+Now playing: [50] Introduction to Arrays (35 min)
+Up Next (Queue) - 1 episode(s):
+  1. Episode ID 20
+  Next to play: 20 | Last in line: 20
+History (Stack, top first) - 2/500:
+  1. Episode ID 70
+  2. Episode ID 30
+  Back will return to: 70
+
+Enter your choice: 14
+Now playing: [70] Queue Simulation (42 min)
+
+Enter your choice: 14
+Now playing: [30] Stacks in Practice (28 min)
+
+Enter your choice: 14
+No previous episode.
+
+Enter your choice: 14
+No previous episode.
+
+Enter your choice: 0
+Saved 7 episode(s) to episodes.txt.
+Goodbye!

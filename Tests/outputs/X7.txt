@@ -1,0 +1,72 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode (choose location)
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show BST index 
+-- Playback (Queue + Stack) --
+10. Add episode to Up Next
+11. Queue the whole playlist
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID (BST)
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 1
+Enter title: A
+Enter duration (minutes): 30
+Episode [1] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 2
+Enter title: B
+Enter duration (minutes): 30
+Episode [2] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 3
+Enter title: C
+Enter duration (minutes): 10
+Episode [3] added. Playlist now has 3 episode(s).
+
+Enter your choice: 8
+Playlist sorted by duration (shortest first).
+Playlist contains 3 episodes:
+============================================
+ID	Title			Time
+============================================
+3	C			10 min
+2	B			30 min
+1	A			30 min
+============================================
+
+Enter your choice: 0
+Saved 3 episode(s) to episodes.txt.
+Goodbye!

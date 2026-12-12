@@ -1,0 +1,116 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode (choose location)
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show BST index 
+-- Playback (Queue + Stack) --
+10. Add episode to Up Next
+11. Queue the whole playlist
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID (BST)
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 5
+Enter title: Intro to Stacks
+Enter duration (minutes): 30
+Episode [5] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 3
+Enter title: Queues Explained
+Enter duration (minutes): 45
+Episode [3] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 8
+Enter title: Binary Trees 101
+Enter duration (minutes): 25
+Episode [8] added. Playlist now has 3 episode(s).
+
+Enter your choice: 6
+Playlist contains 3 episodes:
+============================================
+ID	Title			Time
+============================================
+5	Intro to Stacks			30 min
+3	Queues Explained			45 min
+8	Binary Trees 101			25 min
+============================================
+
+Enter your choice: 4
+Enter episode ID: 3
+Found: [3] Queues Explained (45 min)
+
+Enter your choice: 5
+Enter part of the title: tree
+  [8] Binary Trees 101 (25 min)
+1 match(es) found.
+
+Enter your choice: 2
+Enter episode ID to update: 3
+Current: [3] Queues Explained (45 min)
+1. Change title
+2. Change duration
+Enter your choice: 1
+New title: Queues and Buffers
+Episode [3] updated.
+
+Enter your choice: 2
+Enter episode ID to update: 5
+Current: [5] Intro to Stacks (30 min)
+1. Change title
+2. Change duration
+Enter your choice: 2
+New duration (minutes): 40
+Episode [5] updated.
+
+Enter your choice: 6
+Playlist contains 3 episodes:
+============================================
+ID	Title			Time
+============================================
+5	Intro to Stacks			40 min
+3	Queues and Buffers			45 min
+8	Binary Trees 101			25 min
+============================================
+
+Enter your choice: 7
+
+======== Playlist Summary ========
+Episodes            : 3
+Total listening time: 1 h 50 min
+Longest  : Queues and Buffers (45 min)
+Shortest : Binary Trees 101 (25 min)
+
+Enter your choice: 0
+Saved 3 episode(s) to episodes.txt.
+Goodbye!

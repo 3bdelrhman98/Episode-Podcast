@@ -1,0 +1,9 @@
+5|30|Intro to Stacks
+3|45|Queues Explained
+
+abc|20|Letters as ID
+5|10|Repeated ID
+9|-5|Negative Duration
+10|20|   
+11 20 No Bars
+8|25|Binary Trees 101

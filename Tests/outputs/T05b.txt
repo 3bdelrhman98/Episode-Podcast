@@ -1,0 +1,170 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode (choose location)
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show BST index 
+-- Playback (Queue + Stack) --
+10. Add episode to Up Next
+11. Queue the whole playlist
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID (BST)
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 50
+Enter title: Introduction to Arrays
+Enter duration (minutes): 35
+Episode [50] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 30
+Enter title: Stacks in Practice
+Enter duration (minutes): 28
+Episode [30] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 70
+Enter title: Queue Simulation
+Enter duration (minutes): 42
+Episode [70] added. Playlist now has 3 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 20
+Enter title: Linked List Basics
+Enter duration (minutes): 25
+Episode [20] added. Playlist now has 4 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 40
+Enter title: Binary Search Explained
+Enter duration (minutes): 38
+Episode [40] added. Playlist now has 5 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 60
+Enter title: Binary Trees 101
+Enter duration (minutes): 45
+Episode [60] added. Playlist now has 6 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 80
+Enter title: Sorting Algorithms
+Enter duration (minutes): 33
+Episode [80] added. Playlist now has 7 episode(s).
+
+Enter your choice: 13
+Enter episode ID to play: 40
+Now playing: [40] Binary Search Explained (38 min)
+
+Enter your choice: 13
+Enter episode ID to play: 60
+Now playing: [60] Binary Trees 101 (45 min)
+
+Enter your choice: 13
+Enter episode ID to play: 50
+Now playing: [50] Introduction to Arrays (35 min)
+
+Enter your choice: 13
+Enter episode ID to play: 40
+Now playing: [40] Binary Search Explained (38 min)
+
+Enter your choice: 10
+Enter episode ID to add to Up Next: 40
+Added to Up Next at position 1.
+
+Enter your choice: 10
+Enter episode ID to add to Up Next: 40
+Added to Up Next at position 2.
+
+Enter your choice: 15
+Now playing: [40] Binary Search Explained (38 min)
+Up Next (Queue) - 2 episode(s):
+  1. Episode ID 40
+  2. Episode ID 40
+  Next to play: 40 | Last in line: 40
+History (Stack, top first) - 3/500:
+  1. Episode ID 50
+  2. Episode ID 60
+  3. Episode ID 40
+  Back will return to: 50
+
+Enter your choice: 3
+Enter episode ID to remove: 40
+Removed "Binary Search Explained" from the playlist and the index (also 2 from Up Next, 1 from History).
+
+Enter your choice: 15
+Now playing: nothing.
+Up Next (Queue) - 0 episode(s):
+  (empty)
+History (Stack, top first) - 2/500:
+  1. Episode ID 50
+  2. Episode ID 60
+  Back will return to: 50
+
+Enter your choice: 13
+Enter episode ID to play: 60
+Now playing: [60] Binary Trees 101 (45 min)
+
+Enter your choice: 3
+Enter episode ID to remove: 60
+Removed "Binary Trees 101" from the playlist and the index (also 0 from Up Next, 1 from History).
+
+Enter your choice: 15
+Now playing: nothing.
+Up Next (Queue) - 0 episode(s):
+  (empty)
+History (Stack, top first) - 1/500:
+  1. Episode ID 50
+  Back will return to: 50
+
+Enter your choice: 0
+Saved 5 episode(s) to episodes.txt.
+Goodbye!

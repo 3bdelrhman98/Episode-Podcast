@@ -1,0 +1,187 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode (choose location)
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show BST index 
+-- Playback (Queue + Stack) --
+10. Add episode to Up Next
+11. Queue the whole playlist
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID (BST)
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 50
+Enter title: Introduction to Arrays
+Enter duration (minutes): 35
+Episode [50] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 30
+Enter title: Stacks in Practice
+Enter duration (minutes): 28
+Episode [30] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 70
+Enter title: Queue Simulation
+Enter duration (minutes): 42
+Episode [70] added. Playlist now has 3 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 20
+Enter title: Linked List Basics
+Enter duration (minutes): 25
+Episode [20] added. Playlist now has 4 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 40
+Enter title: Binary Search Explained
+Enter duration (minutes): 38
+Episode [40] added. Playlist now has 5 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 60
+Enter title: Binary Trees 101
+Enter duration (minutes): 45
+Episode [60] added. Playlist now has 6 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 80
+Enter title: Sorting Algorithms
+Enter duration (minutes): 33
+Episode [80] added. Playlist now has 7 episode(s).
+
+Enter your choice: 6
+Playlist contains 7 episodes:
+============================================
+ID	Title			Time
+============================================
+50	Introduction to Arrays			35 min
+30	Stacks in Practice			28 min
+70	Queue Simulation			42 min
+20	Linked List Basics			25 min
+40	Binary Search Explained			38 min
+60	Binary Trees 101			45 min
+80	Sorting Algorithms			33 min
+============================================
+
+Enter your choice: 8
+Playlist sorted by duration (shortest first).
+Playlist contains 7 episodes:
+============================================
+ID	Title			Time
+============================================
+20	Linked List Basics			25 min
+30	Stacks in Practice			28 min
+80	Sorting Algorithms			33 min
+50	Introduction to Arrays			35 min
+40	Binary Search Explained			38 min
+70	Queue Simulation			42 min
+60	Binary Trees 101			45 min
+============================================
+
+Enter your choice: 2
+Enter episode ID to update: 40
+Current: [40] Binary Search Explained (38 min)
+1. Change title
+2. Change duration
+Enter your choice: 1
+New title: Binary Search Deep Dive
+Episode [40] updated.
+
+Enter your choice: 6
+Playlist contains 7 episodes:
+============================================
+ID	Title			Time
+============================================
+20	Linked List Basics			25 min
+30	Stacks in Practice			28 min
+80	Sorting Algorithms			33 min
+50	Introduction to Arrays			35 min
+40	Binary Search Deep Dive			38 min
+70	Queue Simulation			42 min
+60	Binary Trees 101			45 min
+============================================
+
+Enter your choice: 17
+Episodes sorted by ID using BST:
+  [20] Linked List Basics
+  [30] Stacks in Practice
+  [40] Binary Search Deep Dive
+  [50] Introduction to Arrays
+  [60] Binary Trees 101
+  [70] Queue Simulation
+  [80] Sorting Algorithms
+
+Enter your choice: 6
+Playlist contains 7 episodes:
+============================================
+ID	Title			Time
+============================================
+20	Linked List Basics			25 min
+30	Stacks in Practice			28 min
+80	Sorting Algorithms			33 min
+50	Introduction to Arrays			35 min
+40	Binary Search Deep Dive			38 min
+70	Queue Simulation			42 min
+60	Binary Trees 101			45 min
+============================================
+
+Enter your choice: 5
+Enter part of the title: BINARY
+  [40] Binary Search Deep Dive (38 min)
+  [60] Binary Trees 101 (45 min)
+2 match(es) found.
+
+Enter your choice: 0
+Saved 7 episode(s) to episodes.txt.
+Goodbye!
