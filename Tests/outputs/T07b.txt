@@ -26,11 +26,11 @@ Loaded 3 episode(s) from episodes.txt.
 Enter your choice: 6
 Playlist contains 3 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-5	Intro to Stacks			30 min
-3	Queues Explained			45 min
-8	Binary Trees 101			25 min
+5       Intro to Stacks             30 min
+3       Queues Explained            45 min
+8       Binary Trees 101            25 min
 ============================================
 
 Enter your choice: 0

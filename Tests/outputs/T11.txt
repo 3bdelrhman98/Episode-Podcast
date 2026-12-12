@@ -103,15 +103,15 @@ Episode [80] added. Playlist now has 7 episode(s).
 Enter your choice: 6
 Playlist contains 7 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-50	Introduction to Arrays			35 min
-30	Stacks in Practice			28 min
-70	Queue Simulation			42 min
-20	Linked List Basics			25 min
-40	Binary Search Explained			38 min
-60	Binary Trees 101			45 min
-80	Sorting Algorithms			33 min
+50      Introduction to Arrays      35 min
+30      Stacks in Practice          28 min
+70      Queue Simulation            42 min
+20      Linked List Basics          25 min
+40      Binary Search Explained     38 min
+60      Binary Trees 101            45 min
+80      Sorting Algorithms          33 min
 ============================================
 
 Enter your choice: 3
@@ -121,14 +121,14 @@ Removed "Sorting Algorithms" from the playlist (also 0 from Up Next, 0 from Hist
 Enter your choice: 6
 Playlist contains 6 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-50	Introduction to Arrays			35 min
-30	Stacks in Practice			28 min
-70	Queue Simulation			42 min
-20	Linked List Basics			25 min
-40	Binary Search Explained			38 min
-60	Binary Trees 101			45 min
+50      Introduction to Arrays      35 min
+30      Stacks in Practice          28 min
+70      Queue Simulation            42 min
+20      Linked List Basics          25 min
+40      Binary Search Explained     38 min
+60      Binary Trees 101            45 min
 ============================================
 
 Enter your choice: 3
@@ -138,13 +138,13 @@ Removed "Introduction to Arrays" from the playlist (also 0 from Up Next, 0 from 
 Enter your choice: 6
 Playlist contains 5 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-30	Stacks in Practice			28 min
-70	Queue Simulation			42 min
-20	Linked List Basics			25 min
-40	Binary Search Explained			38 min
-60	Binary Trees 101			45 min
+30      Stacks in Practice          28 min
+70      Queue Simulation            42 min
+20      Linked List Basics          25 min
+40      Binary Search Explained     38 min
+60      Binary Trees 101            45 min
 ============================================
 
 Enter your choice: 9

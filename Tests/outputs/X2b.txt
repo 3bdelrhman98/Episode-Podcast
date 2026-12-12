@@ -26,9 +26,9 @@ Loaded 1 episode(s) from episodes.txt.
 Enter your choice: 6
 Playlist contains 1 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-5	Persist Me			99 min
+5       Persist Me                  99 min
 ============================================
 
 Enter your choice: 0

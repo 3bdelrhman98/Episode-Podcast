@@ -163,10 +163,10 @@ Found: [5] Intro to Stacks (30 min)
 Enter your choice: 6
 Playlist contains 2 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-5	Intro to Stacks			30 min
-7	Retry			20 min
+5       Intro to Stacks             30 min
+7       Retry                       20 min
 ============================================
 
 Enter your choice: 0

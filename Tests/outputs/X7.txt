@@ -60,11 +60,11 @@ Enter your choice: 8
 Playlist sorted by duration (shortest first).
 Playlist contains 3 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-3	C			10 min
-2	B			30 min
-1	A			30 min
+3       C                           10 min
+2       B                           30 min
+1       A                           30 min
 ============================================
 
 Enter your choice: 0

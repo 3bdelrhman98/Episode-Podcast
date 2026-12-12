@@ -37,9 +37,9 @@ Episode [60] added. Playlist now has 1 episode(s).
 Enter your choice: 6
 Playlist contains 1 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-60	Spaced Title			10 min
+60      Spaced Title                10 min
 ============================================
 
 Enter your choice: 5

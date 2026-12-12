@@ -82,13 +82,13 @@ Enter your choice: 8
 Playlist sorted by duration (shortest first).
 Playlist contains 5 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-20	Linked List Basics			25 min
-30	Stacks in Practice			28 min
-50	Introduction to Arrays			35 min
-40	Binary Search Explained			38 min
-70	Queue Simulation			42 min
+20      Linked List Basics          25 min
+30      Stacks in Practice          28 min
+50      Introduction to Arrays      35 min
+40      Binary Search Explained     38 min
+70      Queue Simulation            42 min
 ============================================
 
 Enter your choice: 0

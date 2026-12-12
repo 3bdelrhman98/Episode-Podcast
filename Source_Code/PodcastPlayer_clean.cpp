@@ -1,6 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include <sstream>
+#include <iomanip>
 #include "PodcastPlayer.h"
 using namespace std;
 node* root = NULL;
@@ -322,12 +323,12 @@ void displayList() {
     }
     cout << "Playlist contains " << countEpisodes << " episodes:\n";
     cout << "============================================\n";
-    cout << "ID\tTitle\t\t\tTime\n";
+    cout << left << setw(8) << "ID" << setw(28) << "Title" << "Time\n";
     cout << "============================================\n";
     Episode* temp = head;
     while (temp != NULL) {
-        cout << temp->id << "\t"
-            << temp->title << "\t\t\t"
+        cout << left << setw(8) << temp->id
+            << setw(27) << temp->title << " "
             << temp->time << " min\n";
         temp = temp->next;
     }

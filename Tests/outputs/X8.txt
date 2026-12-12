@@ -54,9 +54,9 @@ Episode [1] added. Playlist now has 1 episode(s).
 Enter your choice: 6
 Playlist contains 1 episodes:
 ============================================
-ID	Title			Time
+ID      Title                       Time
 ============================================
-1	Tiny			1 min
+1       Tiny                        1 min
 ============================================
 
 Enter your choice: 0
