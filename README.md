@@ -21,7 +21,7 @@ Every episode is stored only once, in the linked list. The BST keeps a pointer t
 | --- | --- |
 | Source_Code/ | PodcastPlayer.h (structs and declarations), PodcastPlayer_clean.cpp (all the functions and main), run.bat, and sample_episodes.txt |
 | Report/ | The project report (PDF) |
-| Tests/ | test_cases.md, the input files, the saved outputs, and run_all.ps1 which runs every scenario |
+| Tests/ | test_cases.md, the test cases with their expected and actual results |
 | Screenshots/ | Console and code screenshots, named as listed in Tests/test_cases.md |
 
 ## How to build and run
@@ -81,13 +81,7 @@ When you remove an episode it is deleted from the BST, the list, the queue and t
 
 ## Testing
 
-We ran 26 scenarios with scripted input. Each one has an input file in Tests/inputs and a saved output in Tests/outputs. The 28 test cases in section 7 of the report come from them. They also ran with AddressSanitizer and with a heap check, and there were no memory errors and no leaks. To run all of them, build the program first and then:
-
-```
-powershell -ExecutionPolicy Bypass -File Tests\run_all.ps1
-```
-
-The script uses a temporary folder, so it does not touch your episodes.txt. Tests/test_cases.md lists the tests and the screenshots.
+We ran 26 scenarios with scripted input. The 28 test cases in section 7 of the report come from them. They also ran with AddressSanitizer and with a heap check, and there were no memory errors and no leaks. Tests/test_cases.md lists the tests and the screenshots.
 
 ## Known limits
 

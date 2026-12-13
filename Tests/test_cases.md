@@ -4,36 +4,30 @@ Program under test: `PodcastPlayer_clean.cpp` with `PodcastPlayer.h`.
 
 ## 1. Test summary
 
-Every row was run and the real output matched the expected output. The input of each run is in `inputs/` and the full output is in `outputs/`. The list of 28 test cases is in section 7 of the report.
+Every row was run and the real output matched the expected output. The list of 28 test cases is in section 7 of the report.
 
-| Category | Input | Expected | Actual | Result | Run |
-| --- | --- | --- | --- | --- | --- |
-| Normal | Add 5, 3 and 8, then display | Three rows in the order added | 5, 3, 8 | Pass | T01 |
-| Normal | Search ID 3 | Episode 3 is found | Found: [3] Queues Explained (45 min) | Pass | T01 |
-| Normal | Update the duration of ID 5 to 40 | New value in the table | 40 min | Pass | T01 |
-| Normal | Insert at the beginning, position 2, position 10 and position 1 | The list follows the positions | 40, 30, 70, 50, 20 | Pass | T12 |
-| Empty | Display, search, remove, play next and Back with no data | Safe messages | Playlist is empty. Episode 1 not found. Up Next is empty. No previous episode. | Pass | T02 |
-| Single item | Summary, sort and BST with one episode | Works, height 1 | Saved IDs 1, levels 1 | Pass | T04 |
-| Boundary | Remove the last episode, then the first | The list is correct at both ends | 6 rows, then 5 rows starting at 30 | Pass | T11 |
-| Boundary | 502 plays with a history of 500 | Full message, oldest entry dropped | History is full (500 episodes). History 500/500 | Pass | T08 |
-| Boundary | Remove a leaf, a node with one child, and the root | BST stays correct | Preorder 60, 40, 70, 80 at the end | Pass | T09 |
-| Invalid | `abc`, then `99`, in the main menu | Message, then the menu again | Invalid input! Invalid Choice! | Pass | T03 |
-| Invalid | Add ID 5 twice | Refused | An episode with ID 5 already exists. | Pass | T03 |
-| Invalid | ID -5, empty title, title with a bar, duration 0 | Refused | One clear error for each | Pass | T03 |
-| Invalid | Remove, play and queue ID 99 | Not found | Episode 99 not found. | Pass | T03 |
-| Integration | Queue 30, 70, 20, then Play next twice | FIFO | Plays 30, then 70 | Pass | T05a |
-| Integration | Play more episodes, then Back | LIFO | 70, then 30, then No previous episode. | Pass | T05a |
-| Integration | Remove 40 while it is playing, queued twice and in the history | Gone from every structure | also 2 from Up Next, 1 from History | Pass | T05b |
-| File | Save, exit and start again | Same playlist | Loaded 3 episode(s) | Pass | T07a, T07b |
-| File | Start with a damaged file | Bad lines skipped | Warnings for lines 4 to 8, 3 episodes loaded | Pass | T07c |
-| Algorithm | Sort 7 episodes by duration | Shortest first | 20, 30, 80, 50, 40, 70, 60 | Pass | T06 |
-| Algorithm | Search for `BINARY` in the titles | Capital letters do not matter | 2 match(es) found. | Pass | T06 |
-
-To repeat all 26 runs, build with `Source_Code\run.bat`, then from the project folder:
-
-```
-powershell -ExecutionPolicy Bypass -File Tests\run_all.ps1
-```
+| Category | Input | Expected | Actual | Result |
+| --- | --- | --- | --- | --- |
+| Normal | Add 5, 3 and 8, then display | Three rows in the order added | 5, 3, 8 | Pass |
+| Normal | Search ID 3 | Episode 3 is found | Found: [3] Queues Explained (45 min) | Pass |
+| Normal | Update the duration of ID 5 to 40 | New value in the table | 40 min | Pass |
+| Normal | Insert at the beginning, position 2, position 10 and position 1 | The list follows the positions | 40, 30, 70, 50, 20 | Pass |
+| Empty | Display, search, remove, play next and Back with no data | Safe messages | Playlist is empty. Episode 1 not found. Up Next is empty. No previous episode. | Pass |
+| Single item | Summary, sort and BST with one episode | Works, height 1 | Saved IDs 1, levels 1 | Pass |
+| Boundary | Remove the last episode, then the first | The list is correct at both ends | 6 rows, then 5 rows starting at 30 | Pass |
+| Boundary | 502 plays with a history of 500 | Full message, oldest entry dropped | History is full (500 episodes). History 500/500 | Pass |
+| Boundary | Remove a leaf, a node with one child, and the root | BST stays correct | Preorder 60, 40, 70, 80 at the end | Pass |
+| Invalid | `abc`, then `99`, in the main menu | Message, then the menu again | Invalid input! Invalid Choice! | Pass |
+| Invalid | Add ID 5 twice | Refused | An episode with ID 5 already exists. | Pass |
+| Invalid | ID -5, empty title, title with a bar, duration 0 | Refused | One clear error for each | Pass |
+| Invalid | Remove, play and queue ID 99 | Not found | Episode 99 not found. | Pass |
+| Integration | Queue 30, 70, 20, then Play next twice | FIFO | Plays 30, then 70 | Pass |
+| Integration | Play more episodes, then Back | LIFO | 70, then 30, then No previous episode. | Pass |
+| Integration | Remove 40 while it is playing, queued twice and in the history | Gone from every structure | also 2 from Up Next, 1 from History | Pass |
+| File | Save, exit and start again | Same playlist | Loaded 3 episode(s) | Pass |
+| File | Start with a damaged file | Bad lines skipped | Warnings for lines 4 to 8, 3 episodes loaded | Pass |
+| Algorithm | Sort 7 episodes by duration | Shortest first | 20, 30, 80, 50, 40, 70, 60 | Pass |
+| Algorithm | Search for `BINARY` in the titles | Capital letters do not matter | 2 match(es) found. | Pass |
 
 ## 2. Screenshots
 
@@ -59,7 +53,7 @@ Files 08, 13 and 21 (.png) are program output drawn as images, made after the ta
 
 ### Captured program output (.png)
 
-These are not screen captures. They are the output of the scripted test runs in `outputs/`, drawn as images.
+These are not screen captures. They are the output of the scripted test runs, drawn as images.
 
 | File | Tests | Category |
 | --- | --- | --- |
