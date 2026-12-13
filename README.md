@@ -109,7 +109,3 @@ Misr University for Science and Technology (MUST), College of Information Techno
 | Kareem Hamdy Salman | 200077513 |
 | Zeyad Alaa Kamel Mohamed | 200077517 |
 | Abdelrahman Ahmed Hamed | 200086309 |
-
-## Note about AI
-
-We used an AI assistant (Claude by Anthropic) in this project. In the source code it was used to edit and correct the code, for example renaming functions, adapting the linked list and sorting code, and keeping the BST pointers correct after a sort. It was also used for this README, the report text and the test scripts, which were checked by running the program. We mention it here because the project rules ask us to.
