@@ -19,7 +19,7 @@ Every episode is stored only once, in the linked list. The BST keeps a pointer t
 
 | Folder | What is inside |
 | --- | --- |
-| Source_Code/ | PodcastPlayer.h (structs and declarations), PodcastPlayer_clean.cpp (all the functions and main), run.bat, and sample_episodes.txt |
+| Source_Code/ | PodcastPlayer.h (structs and declarations), PodcastPlayer_clean.cpp (all the functions and main), run.bat, the Visual Studio files (PodcastPlayer.sln and PodcastPlayer.vcxproj), and sample_episodes.txt |
 | Report/ | The project report (PDF) |
 | Tests/ | test_cases.md, the input files, the saved outputs, and run_all.ps1 which runs every scenario |
 | Screenshots/ | Console and code screenshots, named as listed in Tests/test_cases.md |
@@ -27,6 +27,8 @@ Every episode is stored only once, in the linked list. The BST keeps a pointer t
 ## How to build and run
 
 On Windows, open Source_Code and double-click **run.bat**. It finds Visual Studio (or g++ if Visual Studio is not there), builds PodcastPlayer_clean.exe and starts it.
+
+You can also open **PodcastPlayer.sln** in Visual Studio and press Ctrl+F5 to build and run it, or F5 to debug it.
 
 To build by hand, open **Developer PowerShell for VS** in the Source_Code folder:
 
