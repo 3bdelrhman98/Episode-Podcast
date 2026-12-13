@@ -1,3 +1,7 @@
 *.exe
 *.obj
 episodes.txt
+.vs/
+x64/
+PodcastPlayer/
+*.vcxproj.user
