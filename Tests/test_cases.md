@@ -39,7 +39,9 @@ powershell -ExecutionPolicy Bypass -File Tests\run_all.ps1
 
 All images are in `Screenshots/`, and the report shows them as Figures 1 to 28 with captions.
 
-### Screenshots of a live run (01 to 39, .jpeg), normal operation
+### Screenshots of a live run (01 to 39), normal operation
+
+Files 08, 13 and 21 (.png) are program output drawn as images, made after the table columns were aligned. The others are screen captures (.jpeg).
 
 | Files | What they show |
 | --- | --- |
