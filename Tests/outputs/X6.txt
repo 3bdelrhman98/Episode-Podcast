@@ -1,0 +1,49 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show ID views
+-- Playback --
+10. Add episode to Up Next
+11. Add the whole playlist to Up Next
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 99999999999
+Invalid input! Please enter a number.
+Enter episode ID: 5
+Enter title: Big Number
+Enter duration (minutes): 12
+Episode [5] added. Playlist now has 1 episode(s).
+
+Enter your choice: 7abc
+
+======== Playlist Summary ========
+Episodes            : 1
+Total listening time: 0 h 12 min
+Longest  : Big Number (12 min)
+Shortest : Big Number (12 min)
+
+Enter your choice: 0
+Saved 1 episode(s) to episodes.txt.
+Goodbye!

@@ -1,0 +1,126 @@
+===== Podcast Episode Player =====
+No saved data found (episodes.txt). Starting with an empty playlist.
+
+----------- Main Menu -----------
+ 1. Add episode
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show ID views
+-- Playback --
+10. Add episode to Up Next
+11. Add the whole playlist to Up Next
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID
+ 0. Save and Exit
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 3
+Enter episode ID: 50
+Enter title: Introduction to Arrays
+Enter duration (minutes): 35
+Episode [50] added. Playlist now has 1 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 1
+Enter episode ID: 30
+Enter title: Stacks in Practice
+Enter duration (minutes): 28
+Episode [30] added. Playlist now has 2 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 2
+Enter episode ID: 70
+Enter title: Queue Simulation
+Enter duration (minutes): 42
+Enter position (starting at 1): 2
+Episode [70] added. Playlist now has 3 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 2
+Enter episode ID: 20
+Enter title: Linked List Basics
+Enter duration (minutes): 25
+Enter position (starting at 1): 10
+Episode [20] added. Playlist now has 4 episode(s).
+
+Enter your choice: 1
+Insert episode at:
+1. Beginning
+2. At a chosen position
+3. End
+Choose an option: 2
+Enter episode ID: 40
+Enter title: Binary Search Explained
+Enter duration (minutes): 38
+Enter position (starting at 1): 1
+Episode [40] added. Playlist now has 5 episode(s).
+
+Enter your choice: 6
+Playlist contains 5 episodes:
+============================================
+ID      Title                       Time
+============================================
+40      Binary Search Explained     38 min
+30      Stacks in Practice          28 min
+70      Queue Simulation            42 min
+50      Introduction to Arrays      35 min
+20      Linked List Basics          25 min
+============================================
+
+Enter your choice: 9
+Saved IDs: 5 | Playlist episodes: 5 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
+Enter your choice: 1
+  [20] Linked List Basics
+  [30] Stacks in Practice
+  [40] Binary Search Explained
+  [50] Introduction to Arrays
+  [70] Queue Simulation
+
+Enter your choice: 9
+Saved IDs: 5 | Playlist episodes: 5 | Levels: 3
+1. Sorted by ID
+2. Parent first
+3. Children first
+Enter your choice: 2
+  [50] Introduction to Arrays
+  [30] Stacks in Practice
+  [20] Linked List Basics
+  [40] Binary Search Explained
+  [70] Queue Simulation
+
+Enter your choice: 4
+Enter episode ID: 20
+Found: [20] Linked List Basics (25 min)
+
+Enter your choice: 0
+Saved 5 episode(s) to episodes.txt.
+Goodbye!

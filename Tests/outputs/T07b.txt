@@ -1,0 +1,38 @@
+===== Podcast Episode Player =====
+Loaded 3 episode(s) from episodes.txt.
+
+----------- Main Menu -----------
+ 1. Add episode
+ 2. Update episode
+ 3. Remove episode
+ 4. Search episode by ID
+ 5. Search episodes by title 
+ 6. Display playlist
+ 7. Playlist summary
+ 8. Sort playlist by duration
+ 9. Show ID views
+-- Playback --
+10. Add episode to Up Next
+11. Add the whole playlist to Up Next
+12. Play next
+13. Play episode by ID
+14. Back to previous episode
+15. Player status
+-- File --
+16. Save now
+-- Sort --
+17. Show episodes sorted by ID
+ 0. Save and Exit
+Enter your choice: 6
+Playlist contains 3 episodes:
+============================================
+ID      Title                       Time
+============================================
+5       Intro to Stacks             30 min
+3       Queues Explained            45 min
+8       Binary Trees 101            25 min
+============================================
+
+Enter your choice: 0
+Saved 3 episode(s) to episodes.txt.
+Goodbye!
